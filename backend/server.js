@@ -11,7 +11,7 @@ app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 5000;
-const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
+const GEMINI_KEY = 'AIzaSyDzHMeTyJzlJNQqBua4nmAxoPrhrMWy2n0';
 
 if (!GEMINI_KEY) {
   console.warn('WARNING: GEMINI_API_KEY not set — LLM endpoints will fail.');
