@@ -1,0 +1,147 @@
+:root{
+  --bg:#f7f7f9;
+  --card:#fff;
+  --accent:#e76f51;
+  --text:#111827;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+.app{
+  max-width:1100px;
+  margin:24px auto;
+  padding:16px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:12px;
+}
+.header h1{margin:0;font-size:1.9rem}
+.subtitle{color:#374151;margin-top:6px}
+
+.searchbar{
+  display:flex;
+  gap:8px;
+  margin:12px 0;
+}
+.searchbar input{
+  flex:1;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #d1d5db;
+  font-size:1rem;
+}
+.btn{
+  padding:10px 14px;
+  background:var(--accent);
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+.btn-muted{
+  background:transparent;
+  color:var(--text);
+  border:1px solid #d1d5db;
+}
+
+.controls{display:flex;gap:8px;margin:12px 0}
+
+.error{color:#b91c1c;margin:8px 0}
+.loading{color:#374151;margin:8px 0}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+  gap:12px;
+  margin-top:12px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:10px;
+  box-shadow:0 6px 14px rgba(2,6,23,0.06);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+.card img{width:100%;height:150px;object-fit:cover}
+.card-body{padding:10px}
+.card h4{margin:0 0 6px 0;font-size:1.05rem}
+.card p{margin:0;color:#6b7280;font-size:0.9rem}
+.card .card-actions{margin-top:10px;display:flex;gap:8px;align-items:center}
+
+.recipe-modal{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:rgba(2,6,23,0.45);
+  padding:20px;
+}
+.modal-inner{
+  width:100%;
+  max-width:900px;
+  max-height:90vh;
+  overflow:auto;
+  background:var(--card);
+  border-radius:12px;
+  padding:16px;
+}
+.modal-inner h2{margin-top:0}
+.modal-inner .ingredients{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ingredient-pill{background:#f3f4f6;padding:6px 8px;border-radius:999px;font-size:0.85rem}
+
+.footer{text-align:center;margin:20px 0;color:#6b7280;font-size:0.9rem}
+.shopping-box{
+  background:#fff;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #e6e6e6;
+  white-space:pre-wrap;
+}
+
+/* Primary button hover */
+.btn:hover{
+  opacity:0.9;
+  filter:brightness(0.92);
+}
+
+/* Secondary button hover */
+.btn-muted:hover{
+  background:#f3f4f6;
+  border-color:#cbd5e1;
+}
+
+/* Card actions button hover (like View) */
+.card .card-actions .btn:hover{
+  transform:scale(1.03);
+  transition:0.15s ease;
+}
+
+/* Card hover lift and shadow */
+.card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 22px rgba(2,6,23,0.12);
+  transition:0.2s ease;
+}
+
+/* Ingredient pill hover */
+.ingredient-pill:hover{
+  background:#e5e7eb;
+}
+/* ENSURE CURSOR HAND ON ALL BUTTON CLICKERS */
+.card-actions button,
+.searchbar button,
+.controls button{
+  cursor:pointer;
+}
